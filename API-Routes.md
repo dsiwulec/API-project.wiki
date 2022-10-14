@@ -1,0 +1,1 @@
+Documentation for the backend API can be found [here](https://github.com/dsiwulec/API-project/blob/main/backend/README.md).
