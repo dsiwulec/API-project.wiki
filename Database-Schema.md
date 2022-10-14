@@ -1,0 +1,1 @@
+The database was created using sqlite3 and the related schema can be found below: ![](https://github.com/dsiwulec/API-project/blob/main/backend/db-schema/db-schema.png)
